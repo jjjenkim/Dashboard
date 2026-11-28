@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T00:50:24.104660",
+    "last_updated": "2026-11-28T23:06:19.086686",
     "total_athletes": 43
   },
   "athletes": [
@@ -4600,7 +4600,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "163744",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=163744&type=result",
-      "current_rank": 1,
+      "current_rank": 30,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -4609,6 +4609,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-11-28",
+          "event": "Parallel Giant Slalom",
+          "rank": 30,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Snow Ruyi",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 3.0
+        },
+        {
+          "date": "2026-11-28",
+          "event": "Parallel Giant Slalom",
+          "rank": 30,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Snow Ruyi",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-03-21",
           "event": "Parallel Slalom",
@@ -5136,28 +5158,6 @@
           "category": "Qualification",
           "discipline": "Parallel Giant Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-02-15",
-          "event": "Parallel Giant Slalom",
-          "rank": 20,
-          "rank_status": null,
-          "points": 110.0,
-          "place": "Val St. Come",
-          "category": "World Cup",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": 11.0
-        },
-        {
-          "date": "2025-02-15",
-          "event": "Parallel Giant Slalom",
-          "rank": 20,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Val St. Come",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -5173,7 +5173,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "111837",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=111837&type=result",
-      "current_rank": 13,
+      "current_rank": 12,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -5182,6 +5182,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-11-28",
+          "event": "Parallel Giant Slalom",
+          "rank": 12,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Snow Ruyi",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 22.0
+        },
+        {
+          "date": "2026-11-28",
+          "event": "Parallel Giant Slalom",
+          "rank": 8,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Snow Ruyi",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-03-15",
           "event": "Parallel Giant Slalom",
@@ -5709,28 +5731,6 @@
           "category": "Qualification",
           "discipline": "Parallel Giant Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-01-25",
-          "event": "Parallel Giant Slalom",
-          "rank": 14,
-          "rank_status": null,
-          "points": 180.0,
-          "place": "Rogla",
-          "category": "World Cup",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": 18.0
-        },
-        {
-          "date": "2025-01-25",
-          "event": "Parallel Giant Slalom",
-          "rank": 13,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Rogla",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -5746,7 +5746,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "188938",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=188938&type=result",
-      "current_rank": 24,
+      "current_rank": 40,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -5755,6 +5755,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-11-28",
+          "event": "Parallel Giant Slalom",
+          "rank": 40,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Snow Ruyi",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-11-28",
+          "event": "Parallel Giant Slalom",
+          "rank": 40,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Snow Ruyi",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-03-15",
           "event": "Parallel Slalom",
@@ -6279,30 +6301,8 @@
           "rank_status": "DNF",
           "points": 0.0,
           "place": "Yanqing (NASC)",
-          "category": "World Cup",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2024-12-08",
-          "event": "Parallel Slalom",
-          "rank": null,
-          "rank_status": "DNF",
-          "points": 0.0,
-          "place": "Yanqing (NASC)",
           "category": "Qualification",
           "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2024-12-07",
-          "event": "Parallel Giant Slalom",
-          "rank": 28,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Yanqing (NASC)",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
           "cup_points": null
         }
       ]
@@ -6319,7 +6319,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "220950",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=220950&type=result",
-      "current_rank": 7,
+      "current_rank": 47,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -6328,6 +6328,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-11-28",
+          "event": "Parallel Giant Slalom",
+          "rank": 47,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Snow Ruyi",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-11-28",
+          "event": "Parallel Giant Slalom",
+          "rank": 47,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Snow Ruyi",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-04-11",
           "event": "Giant Slalom",
@@ -6850,32 +6872,10 @@
           "event": "Parallel Slalom",
           "rank": 17,
           "rank_status": null,
-          "points": 40.6,
-          "place": "Ratschings",
-          "category": "European Cup",
-          "discipline": "Parallel Slalom",
-          "cup_points": 14.0
-        },
-        {
-          "date": "2025-02-01",
-          "event": "Parallel Slalom",
-          "rank": 17,
-          "rank_status": null,
           "points": 0.0,
           "place": "Ratschings",
           "category": "Qualification",
           "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-01-26",
-          "event": "Parallel Giant Slalom",
-          "rank": 31,
-          "rank_status": null,
-          "points": 8.96,
-          "place": "Simonhöhe",
-          "category": "European Cup",
-          "discipline": "Parallel Giant Slalom",
           "cup_points": null
         }
       ]
