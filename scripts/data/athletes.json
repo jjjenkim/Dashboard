@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T23:29:44.401078",
+    "last_updated": "2026-12-01T08:05:01.483115",
     "total_athletes": 43
   },
   "athletes": [
@@ -21427,7 +21427,7 @@
       "team": "Alpine Skiing Team",
       "fis_code": "177571",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=AL&competitorid=177571&type=result",
-      "current_rank": 9,
+      "current_rank": 7,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -21436,6 +21436,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-01",
+          "event": "Giant Slalom",
+          "rank": 7,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Wanlong Ski Resorts",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-11-21",
           "event": "Slalom",
@@ -21974,17 +21985,6 @@
           "category": "Far East Cup",
           "discipline": "Slalom",
           "cup_points": 45.0
-        },
-        {
-          "date": "2025-01-24",
-          "event": "Slalom",
-          "rank": 1,
-          "rank_status": null,
-          "points": 23.0,
-          "place": "Yongpyong Resort",
-          "category": "FIS",
-          "discipline": "Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -22583,6 +22583,17 @@
       },
       "recent_results": [
         {
+          "date": "2026-12-01",
+          "event": "Giant Slalom",
+          "rank": null,
+          "rank_status": "DNF1",
+          "points": 0.0,
+          "place": "Wanlong Ski Resorts",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
+        {
           "date": "2026-11-15",
           "event": "Slalom",
           "rank": null,
@@ -23116,17 +23127,6 @@
           "rank": null,
           "rank_status": "DNF1",
           "points": 0.0,
-          "place": "Nozawa Onsen",
-          "category": "FIS",
-          "discipline": "Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-04-09",
-          "event": "Slalom",
-          "rank": 19,
-          "rank_status": null,
-          "points": 57.16,
           "place": "Nozawa Onsen",
           "category": "FIS",
           "discipline": "Slalom",
