@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T08:05:01.483115",
+    "last_updated": "2026-12-02T14:42:52.685073",
     "total_athletes": 43
   },
   "athletes": [
@@ -19135,7 +19135,7 @@
       "team": "Alpine Skiing Team",
       "fis_code": "163740",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=AL&competitorid=163740&type=result",
-      "current_rank": 4,
+      "current_rank": 19,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -19144,6 +19144,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-02",
+          "event": "Giant Slalom",
+          "rank": null,
+          "rank_status": "DNS1",
+          "points": 0.0,
+          "place": "Wanlong Ski Resorts",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Giant Slalom",
+          "rank": 19,
+          "rank_status": null,
+          "points": 73.85,
+          "place": "Wanlong Ski Resorts",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-11-15",
           "event": "Slalom",
@@ -19669,28 +19691,6 @@
           "points": 23.0,
           "place": "Nozawa Onsen",
           "category": "FIS",
-          "discipline": "Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-24",
-          "event": "Giant Slalom",
-          "rank": 2,
-          "rank_status": null,
-          "points": 29.29,
-          "place": "Nukabira Gensenkyo",
-          "category": "FIS",
-          "discipline": "Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-23",
-          "event": "Giant Slalom",
-          "rank": 2,
-          "rank_status": null,
-          "points": 28.56,
-          "place": "Nukabira Gensenkyo",
-          "category": "National Junior Championships",
           "discipline": "Giant Slalom",
           "cup_points": null
         }
@@ -20291,6 +20291,28 @@
       },
       "recent_results": [
         {
+          "date": "2026-12-02",
+          "event": "Giant Slalom",
+          "rank": null,
+          "rank_status": "DNF1",
+          "points": 0.0,
+          "place": "Wanlong Ski Resorts",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Giant Slalom",
+          "rank": null,
+          "rank_status": "DNF1",
+          "points": 0.0,
+          "place": "Wanlong Ski Resorts",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
+        {
           "date": "2026-11-15",
           "event": "Slalom",
           "rank": null,
@@ -20817,28 +20839,6 @@
           "category": "FIS",
           "discipline": "Giant Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-02-24",
-          "event": "Giant Slalom",
-          "rank": null,
-          "rank_status": "DNF1",
-          "points": 0.0,
-          "place": "Yongpyong Resort",
-          "category": "FIS",
-          "discipline": "Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-02-07",
-          "event": "Slalom",
-          "rank": 7,
-          "rank_status": null,
-          "points": 28.67,
-          "place": "Alpensia Resort",
-          "category": "Far East Cup",
-          "discipline": "Slalom",
-          "cup_points": 36.0
         }
       ]
     },
@@ -20854,7 +20854,7 @@
       "team": "Alpine Skiing Team",
       "fis_code": "203604",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=AL&competitorid=203604&type=result",
-      "current_rank": 23,
+      "current_rank": 6,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -20863,6 +20863,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-02",
+          "event": "Giant Slalom",
+          "rank": null,
+          "rank_status": "DNF1",
+          "points": 0.0,
+          "place": "Wanlong Ski Resorts",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Giant Slalom",
+          "rank": 6,
+          "rank_status": null,
+          "points": 47.08,
+          "place": "Wanlong Ski Resorts",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-11-15",
           "event": "Slalom",
@@ -21390,28 +21412,6 @@
           "category": "National Championships",
           "discipline": "Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-08-22",
-          "event": "Slalom",
-          "rank": null,
-          "rank_status": "DNF1",
-          "points": 0.0,
-          "place": "Mount Hutt",
-          "category": "Australian New Zealand Cup",
-          "discipline": "Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-08-21",
-          "event": "Slalom",
-          "rank": 16,
-          "rank_status": null,
-          "points": 41.55,
-          "place": "Mount Hutt",
-          "category": "Australian New Zealand Cup",
-          "discipline": "Slalom",
-          "cup_points": 15.0
         }
       ]
     },
@@ -21441,7 +21441,7 @@
           "event": "Giant Slalom",
           "rank": 7,
           "rank_status": null,
-          "points": 0.0,
+          "points": 56.2,
           "place": "Wanlong Ski Resorts",
           "category": "FIS",
           "discipline": "Giant Slalom",
@@ -22573,7 +22573,7 @@
       "team": "Alpine Skiing Team",
       "fis_code": "261321",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=AL&competitorid=261321&type=result",
-      "current_rank": 22,
+      "current_rank": 13,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -22582,6 +22582,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-02",
+          "event": "Giant Slalom",
+          "rank": 13,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Wanlong Ski Resorts",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-01",
           "event": "Giant Slalom",
@@ -23117,17 +23128,6 @@
           "rank_status": null,
           "points": 63.72,
           "place": "Hachimantai",
-          "category": "FIS",
-          "discipline": "Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-04-10",
-          "event": "Slalom",
-          "rank": null,
-          "rank_status": "DNF1",
-          "points": 0.0,
-          "place": "Nozawa Onsen",
           "category": "FIS",
           "discipline": "Slalom",
           "cup_points": null
