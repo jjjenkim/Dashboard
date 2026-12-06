@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T23:37:08.134398",
+    "last_updated": "2026-12-06T23:44:47.415629",
     "total_athletes": 43
   },
   "athletes": [
@@ -4600,7 +4600,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "163744",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=163744&type=result",
-      "current_rank": 7,
+      "current_rank": 6,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -4609,6 +4609,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-06",
+          "event": "Parallel Giant Slalom",
+          "rank": 6,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Mylin",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 40.0
+        },
+        {
+          "date": "2026-12-06",
+          "event": "Parallel Giant Slalom",
+          "rank": 6,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Mylin",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-05",
           "event": "Parallel Giant Slalom",
@@ -5136,28 +5158,6 @@
           "category": "Qualification",
           "discipline": "Parallel Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-03-02",
-          "event": "Parallel Giant Slalom",
-          "rank": 7,
-          "rank_status": null,
-          "points": 360.0,
-          "place": "Krynica",
-          "category": "World Cup",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": 36.0
-        },
-        {
-          "date": "2025-03-02",
-          "event": "Parallel Giant Slalom",
-          "rank": 4,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Krynica",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -5173,7 +5173,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "111837",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=111837&type=result",
-      "current_rank": 30,
+      "current_rank": 10,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -5182,6 +5182,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-06",
+          "event": "Parallel Giant Slalom",
+          "rank": 10,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Mylin",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 26.0
+        },
+        {
+          "date": "2026-12-06",
+          "event": "Parallel Giant Slalom",
+          "rank": 8,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Mylin",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-05",
           "event": "Parallel Giant Slalom",
@@ -5706,28 +5728,6 @@
           "rank_status": null,
           "points": 0.0,
           "place": "Krynica",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-02-16",
-          "event": "Parallel Giant Slalom",
-          "rank": 26,
-          "rank_status": null,
-          "points": 50.0,
-          "place": "Val St. Come",
-          "category": "World Cup",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": 5.0
-        },
-        {
-          "date": "2025-02-16",
-          "event": "Parallel Giant Slalom",
-          "rank": 26,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Val St. Come",
           "category": "Qualification",
           "discipline": "Parallel Giant Slalom",
           "cup_points": null
@@ -6319,7 +6319,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "220950",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=220950&type=result",
-      "current_rank": 48,
+      "current_rank": 46,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -6328,6 +6328,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-06",
+          "event": "Parallel Giant Slalom",
+          "rank": 46,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Mylin",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-06",
+          "event": "Parallel Giant Slalom",
+          "rank": 46,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Mylin",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-05",
           "event": "Parallel Giant Slalom",
@@ -6855,28 +6877,6 @@
           "category": "Asian Cup",
           "discipline": "Parallel Slalom",
           "cup_points": 100.0
-        },
-        {
-          "date": "2025-03-04",
-          "event": "Parallel Giant Slalom",
-          "rank": 6,
-          "rank_status": null,
-          "points": 72.0,
-          "place": "High1resort",
-          "category": "Asian Cup",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": 40.0
-        },
-        {
-          "date": "2025-02-02",
-          "event": "Parallel Slalom",
-          "rank": 17,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Ratschings",
-          "category": "Qualification",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -14000,7 +14000,7 @@
       "team": "Cross Country Team",
       "fis_code": "136287",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=CC&competitorid=136287&type=result",
-      "current_rank": 90,
+      "current_rank": 95,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -14009,6 +14009,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-06",
+          "event": "Interval Start",
+          "rank": 95,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Idre",
+          "category": "FIS",
+          "discipline": "Interval Start",
+          "cup_points": null
+        },
         {
           "date": "2026-12-05",
           "event": "Sprint Final",
@@ -14547,17 +14558,6 @@
           "category": "National Championships",
           "discipline": "Sprint Qualification",
           "cup_points": null
-        },
-        {
-          "date": "2025-01-08",
-          "event": "Interval Start",
-          "rank": 2,
-          "rank_status": null,
-          "points": 101.42,
-          "place": "Alpensia Cross-Country Center",
-          "category": "National Championships",
-          "discipline": "Interval Start",
-          "cup_points": null
         }
       ]
     },
@@ -14573,7 +14573,7 @@
       "team": "Cross Country Team",
       "fis_code": "154934",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=CC&competitorid=154934&type=result",
-      "current_rank": 60,
+      "current_rank": 71,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -14582,6 +14582,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-06",
+          "event": "Interval Start",
+          "rank": 71,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Idre",
+          "category": "FIS",
+          "discipline": "Interval Start",
+          "cup_points": null
+        },
         {
           "date": "2026-12-05",
           "event": "Sprint Final",
@@ -15119,17 +15130,6 @@
           "place": "Alpensia Cross-Country Center",
           "category": "FIS",
           "discipline": "Mass Start",
-          "cup_points": null
-        },
-        {
-          "date": "2025-02-12",
-          "event": "Team",
-          "rank": 4,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Harbin",
-          "category": "FIS",
-          "discipline": "Team",
           "cup_points": null
         }
       ]
@@ -15719,7 +15719,7 @@
       "team": "Cross Country Team",
       "fis_code": "162284",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=CC&competitorid=162284&type=result",
-      "current_rank": 35,
+      "current_rank": 39,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -15728,6 +15728,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-06",
+          "event": "Interval Start",
+          "rank": 39,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Idre",
+          "category": "FIS",
+          "discipline": "Interval Start",
+          "cup_points": null
+        },
         {
           "date": "2026-12-04",
           "event": "Interval Start",
@@ -16266,17 +16277,6 @@
           "category": "Far East Cup",
           "discipline": "Interval Start",
           "cup_points": 60.0
-        },
-        {
-          "date": "2025-01-09",
-          "event": "Sprint Final",
-          "rank": 2,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Alpensia Cross-Country Center",
-          "category": "National Championships",
-          "discipline": "Sprint Final",
-          "cup_points": null
         }
       ]
     },
