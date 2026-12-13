@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-12T09:00:14.811244",
+    "last_updated": "2026-12-13T07:12:47.171577",
     "total_athletes": 43
   },
   "athletes": [
@@ -2881,7 +2881,7 @@
       "team": "Mogul Ski Team",
       "fis_code": "229480",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=FS&competitorid=229480&type=result",
-      "current_rank": 3,
+      "current_rank": 16,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -2890,6 +2890,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "event": "Moguls",
+          "rank": 16,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Ruka",
+          "category": "World Cup",
+          "discipline": "Moguls",
+          "cup_points": 17.0
+        },
         {
           "date": "2026-11-27",
           "event": "Moguls",
@@ -3428,17 +3439,6 @@
           "category": "World Cup",
           "discipline": "Dual Moguls",
           "cup_points": 6.0
-        },
-        {
-          "date": "2023-12-15",
-          "event": "Moguls",
-          "rank": 17,
-          "rank_status": null,
-          "points": 140.0,
-          "place": "Alpe d'Huez",
-          "category": "World Cup",
-          "discipline": "Moguls",
-          "cup_points": 14.0
         }
       ]
     },
@@ -3454,7 +3454,7 @@
       "team": "Mogul Ski Team",
       "fis_code": "252896",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=FS&competitorid=252896&type=result",
-      "current_rank": 1,
+      "current_rank": 37,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -3463,6 +3463,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "event": "Moguls",
+          "rank": 37,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Ruka",
+          "category": "World Cup",
+          "discipline": "Moguls",
+          "cup_points": null
+        },
         {
           "date": "2026-11-27",
           "event": "Moguls",
@@ -4001,17 +4012,6 @@
           "category": "Qualification",
           "discipline": "Moguls",
           "cup_points": null
-        },
-        {
-          "date": "2023-12-09",
-          "event": "Dual Moguls",
-          "rank": 35,
-          "rank_status": null,
-          "points": 20.0,
-          "place": "Idre Fjäll",
-          "category": "World Cup",
-          "discipline": "Dual Moguls",
-          "cup_points": null
         }
       ]
     },
@@ -4027,7 +4027,7 @@
       "team": "Mogul Ski Team",
       "fis_code": "258758",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=FS&competitorid=258758&type=result",
-      "current_rank": 4,
+      "current_rank": 29,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -4036,6 +4036,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "event": "Moguls",
+          "rank": 29,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Ruka",
+          "category": "World Cup",
+          "discipline": "Moguls",
+          "cup_points": 4.0
+        },
         {
           "date": "2026-11-27",
           "event": "Moguls",
@@ -4574,17 +4585,6 @@
           "category": "FIS Junior World Ski Championships",
           "discipline": "Moguls",
           "cup_points": null
-        },
-        {
-          "date": "2022-12-17",
-          "event": "Dual Moguls",
-          "rank": 25,
-          "rank_status": null,
-          "points": 60.0,
-          "place": "Alpe d'Huez",
-          "category": "World Cup",
-          "discipline": "Dual Moguls",
-          "cup_points": 6.0
         }
       ]
     },
@@ -4600,7 +4600,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "163744",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=163744&type=result",
-      "current_rank": 6,
+      "current_rank": 1,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -4609,6 +4609,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Giant Slalom",
+          "rank": 1,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cortina d'Ampezzo",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 100.0
+        },
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Giant Slalom",
+          "rank": 3,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cortina d'Ampezzo",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-06",
           "event": "Parallel Giant Slalom",
@@ -5136,28 +5158,6 @@
           "category": "Qualification",
           "discipline": "Parallel Giant Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-03-15",
-          "event": "Parallel Slalom",
-          "rank": 5,
-          "rank_status": null,
-          "points": 450.0,
-          "place": "Winterberg",
-          "category": "World Cup",
-          "discipline": "Parallel Slalom",
-          "cup_points": 45.0
-        },
-        {
-          "date": "2025-03-15",
-          "event": "Parallel Slalom",
-          "rank": 1,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Winterberg",
-          "category": "Qualification",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -5173,7 +5173,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "111837",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=111837&type=result",
-      "current_rank": 10,
+      "current_rank": 14,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -5182,6 +5182,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Giant Slalom",
+          "rank": 14,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cortina d'Ampezzo",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 19.0
+        },
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Giant Slalom",
+          "rank": 13,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cortina d'Ampezzo",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-06",
           "event": "Parallel Giant Slalom",
@@ -5709,28 +5731,6 @@
           "category": "Qualification",
           "discipline": "Parallel Giant Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-03-01",
-          "event": "Parallel Giant Slalom",
-          "rank": 14,
-          "rank_status": null,
-          "points": 180.0,
-          "place": "Krynica",
-          "category": "World Cup",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": 18.0
-        },
-        {
-          "date": "2025-03-01",
-          "event": "Parallel Giant Slalom",
-          "rank": 14,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Krynica",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -5746,7 +5746,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "188938",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=188938&type=result",
-      "current_rank": 21,
+      "current_rank": 42,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -5755,6 +5755,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Giant Slalom",
+          "rank": 42,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cortina d'Ampezzo",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Giant Slalom",
+          "rank": 42,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cortina d'Ampezzo",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-05",
           "event": "Parallel Giant Slalom",
@@ -6282,28 +6304,6 @@
           "category": "World Cup",
           "discipline": "Parallel Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-01-14",
-          "event": "Parallel Slalom",
-          "rank": null,
-          "rank_status": "DNF",
-          "points": 0.0,
-          "place": "Bad Gastein",
-          "category": "Qualification",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-01-11",
-          "event": "Parallel Giant Slalom",
-          "rank": 26,
-          "rank_status": null,
-          "points": 50.0,
-          "place": "Scuol",
-          "category": "World Cup",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": 5.0
         }
       ]
     },
@@ -6319,7 +6319,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "220950",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=220950&type=result",
-      "current_rank": 46,
+      "current_rank": 44,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -6328,6 +6328,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Giant Slalom",
+          "rank": 44,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cortina d'Ampezzo",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Giant Slalom",
+          "rank": 44,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cortina d'Ampezzo",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-06",
           "event": "Parallel Giant Slalom",
@@ -6855,28 +6877,6 @@
           "category": "World Championships",
           "discipline": "Parallel Giant Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-03-20",
-          "event": "Parallel Giant Slalom",
-          "rank": 33,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Engadin",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-05",
-          "event": "Parallel Slalom",
-          "rank": 1,
-          "rank_status": null,
-          "points": 180.0,
-          "place": "High1resort",
-          "category": "Asian Cup",
-          "discipline": "Parallel Slalom",
-          "cup_points": 100.0
         }
       ]
     },
@@ -6892,7 +6892,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "188936",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=188936&type=result",
-      "current_rank": 4,
+      "current_rank": 32,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -6901,6 +6901,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Slalom",
+          "rank": 32,
+          "rank_status": null,
+          "points": 5.2,
+          "place": "Götschen",
+          "category": "European Cup",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-12",
+          "event": "Parallel Slalom",
+          "rank": 32,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Götschen",
+          "category": "Qualification",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-04-11",
           "event": "Giant Slalom",
@@ -7421,29 +7443,7 @@
         {
           "date": "2025-03-16",
           "event": "Parallel Slalom",
-          "rank": 5,
-          "rank_status": null,
-          "points": 99.0,
-          "place": "Davos",
-          "category": "European Cup",
-          "discipline": "Parallel Slalom",
-          "cup_points": 45.0
-        },
-        {
-          "date": "2025-03-16",
-          "event": "Parallel Slalom",
           "rank": 2,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Davos",
-          "category": "Qualification",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-15",
-          "event": "Parallel Slalom",
-          "rank": 4,
           "rank_status": null,
           "points": 0.0,
           "place": "Davos",
