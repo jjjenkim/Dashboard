@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-13T07:12:47.171577",
+    "last_updated": "2026-12-14T07:16:26.748720",
     "total_athletes": 43
   },
   "athletes": [
@@ -2895,7 +2895,7 @@
           "event": "Moguls",
           "rank": 16,
           "rank_status": null,
-          "points": 0.0,
+          "points": 150.0,
           "place": "Ruka",
           "category": "World Cup",
           "discipline": "Moguls",
@@ -3468,7 +3468,7 @@
           "event": "Moguls",
           "rank": 37,
           "rank_status": null,
-          "points": 0.0,
+          "points": 19.4,
           "place": "Ruka",
           "category": "World Cup",
           "discipline": "Moguls",
@@ -4041,7 +4041,7 @@
           "event": "Moguls",
           "rank": 29,
           "rank_status": null,
-          "points": 0.0,
+          "points": 36.0,
           "place": "Ruka",
           "category": "World Cup",
           "discipline": "Moguls",
@@ -4614,7 +4614,7 @@
           "event": "Parallel Giant Slalom",
           "rank": 1,
           "rank_status": null,
-          "points": 0.0,
+          "points": 1000.0,
           "place": "Cortina d'Ampezzo",
           "category": "World Cup",
           "discipline": "Parallel Giant Slalom",
@@ -5187,7 +5187,7 @@
           "event": "Parallel Giant Slalom",
           "rank": 14,
           "rank_status": null,
-          "points": 0.0,
+          "points": 180.0,
           "place": "Cortina d'Ampezzo",
           "category": "World Cup",
           "discipline": "Parallel Giant Slalom",
@@ -5760,7 +5760,7 @@
           "event": "Parallel Giant Slalom",
           "rank": 42,
           "rank_status": null,
-          "points": 0.0,
+          "points": 17.9,
           "place": "Cortina d'Ampezzo",
           "category": "World Cup",
           "discipline": "Parallel Giant Slalom",
@@ -6333,7 +6333,7 @@
           "event": "Parallel Giant Slalom",
           "rank": 44,
           "rank_status": null,
-          "points": 0.0,
+          "points": 17.3,
           "place": "Cortina d'Ampezzo",
           "category": "World Cup",
           "discipline": "Parallel Giant Slalom",
@@ -6892,7 +6892,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "188936",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=188936&type=result",
-      "current_rank": 32,
+      "current_rank": 21,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -6901,6 +6901,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-13",
+          "event": "Parallel Slalom",
+          "rank": 21,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Götschen",
+          "category": "European Cup",
+          "discipline": "Parallel Slalom",
+          "cup_points": 10.0
+        },
+        {
+          "date": "2026-12-13",
+          "event": "Parallel Slalom",
+          "rank": 21,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Götschen",
+          "category": "Qualification",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-12",
           "event": "Parallel Slalom",
@@ -7427,28 +7449,6 @@
           "place": "Engadin",
           "category": "World Championships",
           "discipline": "Parallel Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-20",
-          "event": "Parallel Giant Slalom",
-          "rank": 40,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Engadin",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-16",
-          "event": "Parallel Slalom",
-          "rank": 2,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Davos",
-          "category": "Qualification",
-          "discipline": "Parallel Slalom",
           "cup_points": null
         }
       ]
@@ -8625,7 +8625,7 @@
           "event": "Halfpipe",
           "rank": 10,
           "rank_status": null,
-          "points": 248.6,
+          "points": 0.0,
           "place": "Secret Garden",
           "category": "World Cup",
           "discipline": "Halfpipe",
@@ -9198,7 +9198,7 @@
           "event": "Halfpipe",
           "rank": 14,
           "rank_status": null,
-          "points": 162.9,
+          "points": 0.0,
           "place": "Secret Garden",
           "category": "World Cup",
           "discipline": "Halfpipe",
@@ -9771,7 +9771,7 @@
           "event": "Halfpipe",
           "rank": 21,
           "rank_status": null,
-          "points": 76.3,
+          "points": 0.0,
           "place": "Secret Garden",
           "category": "World Cup",
           "discipline": "Halfpipe",
@@ -11796,15 +11796,26 @@
       "team": "Snowboard Park Team",
       "fis_code": "261339",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=261339&type=result",
-      "current_rank": 7,
+      "current_rank": 4,
       "best_rank": 1,
-      "season_starts": 39,
+      "season_starts": 40,
       "medals": {
         "gold": 0,
         "silver": 0,
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-13",
+          "event": "Slopestyle",
+          "rank": 4,
+          "rank_status": null,
+          "points": 574.2,
+          "place": "Breckenridge",
+          "category": "World Cup",
+          "discipline": "Slopestyle",
+          "cup_points": 50.0
+        },
         {
           "date": "2026-12-10",
           "event": "Slopestyle",
