@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T07:16:26.748720",
+    "last_updated": "2026-12-15T13:33:47.144024",
     "total_athletes": 43
   },
   "athletes": [
@@ -6906,7 +6906,7 @@
           "event": "Parallel Slalom",
           "rank": 21,
           "rank_status": null,
-          "points": 0.0,
+          "points": 24.0,
           "place": "Götschen",
           "category": "European Cup",
           "discipline": "Parallel Slalom",
@@ -8625,7 +8625,7 @@
           "event": "Halfpipe",
           "rank": 10,
           "rank_status": null,
-          "points": 0.0,
+          "points": 248.6,
           "place": "Secret Garden",
           "category": "World Cup",
           "discipline": "Halfpipe",
@@ -9198,7 +9198,7 @@
           "event": "Halfpipe",
           "rank": 14,
           "rank_status": null,
-          "points": 0.0,
+          "points": 162.9,
           "place": "Secret Garden",
           "category": "World Cup",
           "discipline": "Halfpipe",
@@ -9771,7 +9771,7 @@
           "event": "Halfpipe",
           "rank": 21,
           "rank_status": null,
-          "points": 0.0,
+          "points": 76.3,
           "place": "Secret Garden",
           "category": "World Cup",
           "discipline": "Halfpipe",
