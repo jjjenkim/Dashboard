@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T23:39:03.760244",
+    "last_updated": "2026-12-17T21:37:45.907055",
     "total_athletes": 43
   },
   "athletes": [
@@ -4600,7 +4600,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "163744",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=163744&type=result",
-      "current_rank": 1,
+      "current_rank": 13,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -4609,6 +4609,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-17",
+          "event": "Parallel Giant Slalom",
+          "rank": 13,
+          "rank_status": null,
+          "points": 200.0,
+          "place": "Carezza",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 20.0
+        },
+        {
+          "date": "2026-12-17",
+          "event": "Parallel Giant Slalom",
+          "rank": 11,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Carezza",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-12",
           "event": "Parallel Giant Slalom",
@@ -5136,28 +5158,6 @@
           "category": "Qualification",
           "discipline": "Parallel Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-03-20",
-          "event": "Parallel Giant Slalom",
-          "rank": 3,
-          "rank_status": null,
-          "points": 600.0,
-          "place": "Engadin",
-          "category": "World Championships",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-20",
-          "event": "Parallel Giant Slalom",
-          "rank": 1,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Engadin",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -5173,7 +5173,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "111837",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=111837&type=result",
-      "current_rank": 14,
+      "current_rank": 32,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -5182,6 +5182,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-17",
+          "event": "Parallel Giant Slalom",
+          "rank": 32,
+          "rank_status": null,
+          "points": 26.0,
+          "place": "Carezza",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 1.0
+        },
+        {
+          "date": "2026-12-17",
+          "event": "Parallel Giant Slalom",
+          "rank": 32,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Carezza",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-12",
           "event": "Parallel Giant Slalom",
@@ -5709,28 +5731,6 @@
           "category": "Qualification",
           "discipline": "Parallel Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-03-02",
-          "event": "Parallel Giant Slalom",
-          "rank": 3,
-          "rank_status": null,
-          "points": 600.0,
-          "place": "Krynica",
-          "category": "World Cup",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": 60.0
-        },
-        {
-          "date": "2025-03-02",
-          "event": "Parallel Giant Slalom",
-          "rank": 5,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Krynica",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -5746,7 +5746,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "188938",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=188938&type=result",
-      "current_rank": 42,
+      "current_rank": 2,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -5755,6 +5755,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-17",
+          "event": "Parallel Giant Slalom",
+          "rank": 2,
+          "rank_status": null,
+          "points": 800.0,
+          "place": "Carezza",
+          "category": "World Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 80.0
+        },
+        {
+          "date": "2026-12-17",
+          "event": "Parallel Giant Slalom",
+          "rank": 2,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Carezza",
+          "category": "Qualification",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-12",
           "event": "Parallel Giant Slalom",
@@ -6282,28 +6304,6 @@
           "category": "World Cup",
           "discipline": "Parallel Giant Slalom",
           "cup_points": 3.0
-        },
-        {
-          "date": "2025-01-18",
-          "event": "Parallel Giant Slalom",
-          "rank": 28,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Bansko",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-01-14",
-          "event": "Parallel Slalom",
-          "rank": null,
-          "rank_status": "DNF",
-          "points": 0.0,
-          "place": "Bad Gastein",
-          "category": "World Cup",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -8611,7 +8611,7 @@
       "team": "Snowboard Park Team",
       "fis_code": "239112",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=239112&type=result",
-      "current_rank": 10,
+      "current_rank": 6,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -8620,6 +8620,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-17",
+          "event": "Halfpipe",
+          "rank": 6,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Copper",
+          "category": "Qualification",
+          "discipline": "Halfpipe",
+          "cup_points": null
+        },
         {
           "date": "2026-12-11",
           "event": "Halfpipe",
@@ -9158,17 +9169,6 @@
           "category": "Qualification",
           "discipline": "Halfpipe",
           "cup_points": null
-        },
-        {
-          "date": "2023-02-04",
-          "event": "Halfpipe",
-          "rank": 4,
-          "rank_status": null,
-          "points": 460.3,
-          "place": "Mammoth Mountain",
-          "category": "World Cup",
-          "discipline": "Halfpipe",
-          "cup_points": 50.0
         }
       ]
     },
@@ -9184,7 +9184,7 @@
       "team": "Snowboard Park Team",
       "fis_code": "261333",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=261333&type=result",
-      "current_rank": 14,
+      "current_rank": 11,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -9193,6 +9193,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-17",
+          "event": "Halfpipe",
+          "rank": 11,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Copper",
+          "category": "Qualification",
+          "discipline": "Halfpipe",
+          "cup_points": null
+        },
         {
           "date": "2026-12-11",
           "event": "Halfpipe",
@@ -9731,17 +9742,6 @@
           "category": "FIS",
           "discipline": "Halfpipe",
           "cup_points": null
-        },
-        {
-          "date": "2022-10-08",
-          "event": "Halfpipe",
-          "rank": 3,
-          "rank_status": null,
-          "points": 10.4,
-          "place": "Cardrona Alpine Resort",
-          "category": "Australian New Zealand Cup",
-          "discipline": "Halfpipe",
-          "cup_points": 60.0
         }
       ]
     },
@@ -9757,7 +9757,7 @@
       "team": "Snowboard Park Team",
       "fis_code": "261977",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=261977&type=result",
-      "current_rank": 21,
+      "current_rank": 23,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -9766,6 +9766,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-17",
+          "event": "Halfpipe",
+          "rank": 23,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Copper",
+          "category": "Qualification",
+          "discipline": "Halfpipe",
+          "cup_points": null
+        },
         {
           "date": "2026-12-11",
           "event": "Halfpipe",
@@ -10304,17 +10315,6 @@
           "category": "FIS",
           "discipline": "Halfpipe",
           "cup_points": null
-        },
-        {
-          "date": "2023-02-09",
-          "event": "Halfpipe",
-          "rank": 9,
-          "rank_status": null,
-          "points": 27.5,
-          "place": "Aspen Snowmass, CO",
-          "category": "Nor-Am Cup",
-          "discipline": "Halfpipe",
-          "cup_points": 29.0
         }
       ]
     },
@@ -11233,6 +11233,17 @@
       },
       "recent_results": [
         {
+          "date": "2026-12-17",
+          "event": "Big Air",
+          "rank": 11,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Schilthorn",
+          "category": "European Cup",
+          "discipline": "Big Air",
+          "cup_points": 24.0
+        },
+        {
           "date": "2026-10-07",
           "event": "Slopestyle",
           "rank": null,
@@ -11770,17 +11781,6 @@
           "category": "Australian New Zealand Cup",
           "discipline": "Slopestyle",
           "cup_points": 100.0
-        },
-        {
-          "date": "2023-03-26",
-          "event": "Slopestyle",
-          "rank": 25,
-          "rank_status": null,
-          "points": 105.6,
-          "place": "Silvaplana",
-          "category": "World Cup",
-          "discipline": "Slopestyle",
-          "cup_points": 6.0
         }
       ]
     },
