@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T21:37:45.907055",
+    "last_updated": "2026-12-18T21:26:00.845305",
     "total_athletes": 43
   },
   "athletes": [
@@ -11237,7 +11237,7 @@
           "event": "Big Air",
           "rank": 11,
           "rank_status": null,
-          "points": 0.0,
+          "points": 37.4,
           "place": "Schilthorn",
           "category": "European Cup",
           "discipline": "Big Air",
@@ -12283,7 +12283,7 @@
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=270266&type=result",
       "current_rank": null,
       "best_rank": null,
-      "season_starts": 47,
+      "season_starts": 48,
       "medals": {
         "gold": 0,
         "silver": 0,
