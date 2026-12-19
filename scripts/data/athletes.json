@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T21:26:00.845305",
+    "last_updated": "2026-12-19T20:42:34.425858",
     "total_athletes": 43
   },
   "athletes": [
@@ -4600,7 +4600,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "163744",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=163744&type=result",
-      "current_rank": 13,
+      "current_rank": 10,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -4609,6 +4609,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-19",
+          "event": "Parallel Slalom",
+          "rank": 10,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Davos",
+          "category": "World Cup",
+          "discipline": "Parallel Slalom",
+          "cup_points": 26.0
+        },
+        {
+          "date": "2026-12-19",
+          "event": "Parallel Slalom",
+          "rank": 5,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Davos",
+          "category": "Qualification",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-17",
           "event": "Parallel Giant Slalom",
@@ -5136,28 +5158,6 @@
           "category": "Qualification",
           "discipline": "Parallel Team",
           "cup_points": null
-        },
-        {
-          "date": "2025-03-22",
-          "event": "Parallel Slalom",
-          "rank": 7,
-          "rank_status": null,
-          "points": 360.0,
-          "place": "Engadin",
-          "category": "World Championships",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-22",
-          "event": "Parallel Slalom",
-          "rank": 11,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Engadin",
-          "category": "Qualification",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -5173,7 +5173,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "111837",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=111837&type=result",
-      "current_rank": 32,
+      "current_rank": 33,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -5182,6 +5182,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-19",
+          "event": "Parallel Slalom",
+          "rank": 33,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Davos",
+          "category": "World Cup",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-19",
+          "event": "Parallel Slalom",
+          "rank": 33,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Davos",
+          "category": "Qualification",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-17",
           "event": "Parallel Giant Slalom",
@@ -5709,28 +5731,6 @@
           "category": "Qualification",
           "discipline": "Parallel Giant Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-03-15",
-          "event": "Parallel Slalom",
-          "rank": 30,
-          "rank_status": null,
-          "points": 32.0,
-          "place": "Winterberg",
-          "category": "World Cup",
-          "discipline": "Parallel Slalom",
-          "cup_points": 1.0
-        },
-        {
-          "date": "2025-03-15",
-          "event": "Parallel Slalom",
-          "rank": 30,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Winterberg",
-          "category": "Qualification",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -5746,7 +5746,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "188938",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=188938&type=result",
-      "current_rank": 2,
+      "current_rank": 33,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -5755,6 +5755,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-19",
+          "event": "Parallel Slalom",
+          "rank": 33,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Davos",
+          "category": "World Cup",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-19",
+          "event": "Parallel Slalom",
+          "rank": 33,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Davos",
+          "category": "Qualification",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-17",
           "event": "Parallel Giant Slalom",
@@ -6282,28 +6304,6 @@
           "category": "World Cup",
           "discipline": "Parallel Giant Slalom",
           "cup_points": 13.0
-        },
-        {
-          "date": "2025-01-19",
-          "event": "Parallel Giant Slalom",
-          "rank": 18,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Bansko",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-01-18",
-          "event": "Parallel Giant Slalom",
-          "rank": 28,
-          "rank_status": null,
-          "points": 40.0,
-          "place": "Bansko",
-          "category": "World Cup",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": 3.0
         }
       ]
     },
@@ -6319,7 +6319,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "220950",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=220950&type=result",
-      "current_rank": 44,
+      "current_rank": 49,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -6328,6 +6328,28 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-19",
+          "event": "Parallel Slalom",
+          "rank": 49,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Davos",
+          "category": "World Cup",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
+        {
+          "date": "2026-12-19",
+          "event": "Parallel Slalom",
+          "rank": 49,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Davos",
+          "category": "Qualification",
+          "discipline": "Parallel Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-12",
           "event": "Parallel Giant Slalom",
@@ -6854,28 +6876,6 @@
           "place": "Engadin",
           "category": "World Championships",
           "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-22",
-          "event": "Parallel Slalom",
-          "rank": 37,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Engadin",
-          "category": "Qualification",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-20",
-          "event": "Parallel Giant Slalom",
-          "rank": 33,
-          "rank_status": null,
-          "points": 24.0,
-          "place": "Engadin",
-          "category": "World Championships",
-          "discipline": "Parallel Giant Slalom",
           "cup_points": null
         }
       ]
