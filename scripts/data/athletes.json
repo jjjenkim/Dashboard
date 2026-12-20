@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-19T20:42:34.425858",
+    "last_updated": "2026-12-20T20:54:56.198944",
     "total_athletes": 43
   },
   "athletes": [
@@ -8611,7 +8611,7 @@
       "team": "Snowboard Park Team",
       "fis_code": "239112",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=239112&type=result",
-      "current_rank": 6,
+      "current_rank": 11,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -8620,6 +8620,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-19",
+          "event": "Halfpipe",
+          "rank": 11,
+          "rank_status": null,
+          "points": 206.8,
+          "place": "Copper",
+          "category": "World Cup",
+          "discipline": "Halfpipe",
+          "cup_points": 24.0
+        },
         {
           "date": "2026-12-17",
           "event": "Halfpipe",
@@ -9158,17 +9169,6 @@
           "category": "World Cup",
           "discipline": "Halfpipe",
           "cup_points": 50.0
-        },
-        {
-          "date": "2023-02-09",
-          "event": "Halfpipe",
-          "rank": 2,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Calgary",
-          "category": "Qualification",
-          "discipline": "Halfpipe",
-          "cup_points": null
         }
       ]
     },
@@ -9184,7 +9184,7 @@
       "team": "Snowboard Park Team",
       "fis_code": "261333",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=261333&type=result",
-      "current_rank": 11,
+      "current_rank": 9,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -9193,6 +9193,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-19",
+          "event": "Halfpipe",
+          "rank": 9,
+          "rank_status": null,
+          "points": 267.7,
+          "place": "Copper",
+          "category": "World Cup",
+          "discipline": "Halfpipe",
+          "cup_points": 29.0
+        },
         {
           "date": "2026-12-17",
           "event": "Halfpipe",
@@ -9731,17 +9742,6 @@
           "category": "National Championships",
           "discipline": "Halfpipe",
           "cup_points": null
-        },
-        {
-          "date": "2023-02-13",
-          "event": "Halfpipe",
-          "rank": 1,
-          "rank_status": null,
-          "points": 10.0,
-          "place": "Pheonix PyeongChang",
-          "category": "FIS",
-          "discipline": "Halfpipe",
-          "cup_points": null
         }
       ]
     },
@@ -9766,6 +9766,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-19",
+          "event": "Halfpipe",
+          "rank": 23,
+          "rank_status": null,
+          "points": 22.6,
+          "place": "Copper",
+          "category": "World Cup",
+          "discipline": "Halfpipe",
+          "cup_points": 8.0
+        },
         {
           "date": "2026-12-17",
           "event": "Halfpipe",
@@ -10302,17 +10313,6 @@
           "points": 66.8,
           "place": "Ajigasawa",
           "category": "National Championships",
-          "discipline": "Halfpipe",
-          "cup_points": null
-        },
-        {
-          "date": "2023-03-12",
-          "event": "Halfpipe",
-          "rank": 13,
-          "rank_status": null,
-          "points": 22.4,
-          "place": "Sapporo Bankei",
-          "category": "FIS",
           "discipline": "Halfpipe",
           "cup_points": null
         }
