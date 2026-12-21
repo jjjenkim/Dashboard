@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-20T20:54:56.198944",
+    "last_updated": "2026-12-21T23:55:04.585051",
     "total_athletes": 43
   },
   "athletes": [
@@ -4614,7 +4614,7 @@
           "event": "Parallel Slalom",
           "rank": 10,
           "rank_status": null,
-          "points": 0.0,
+          "points": 260.0,
           "place": "Davos",
           "category": "World Cup",
           "discipline": "Parallel Slalom",
@@ -5187,7 +5187,7 @@
           "event": "Parallel Slalom",
           "rank": 33,
           "rank_status": null,
-          "points": 0.0,
+          "points": 24.0,
           "place": "Davos",
           "category": "World Cup",
           "discipline": "Parallel Slalom",
@@ -5760,7 +5760,7 @@
           "event": "Parallel Slalom",
           "rank": 33,
           "rank_status": null,
-          "points": 0.0,
+          "points": 24.0,
           "place": "Davos",
           "category": "World Cup",
           "discipline": "Parallel Slalom",
@@ -6333,7 +6333,7 @@
           "event": "Parallel Slalom",
           "rank": 49,
           "rank_status": null,
-          "points": 0.0,
+          "points": 15.8,
           "place": "Davos",
           "category": "World Cup",
           "discipline": "Parallel Slalom",
