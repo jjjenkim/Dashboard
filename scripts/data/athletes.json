@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-21T23:55:04.585051",
+    "last_updated": "2026-12-22T22:38:24.196930",
     "total_athletes": 43
   },
   "athletes": [
@@ -6319,7 +6319,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "220950",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=220950&type=result",
-      "current_rank": 49,
+      "current_rank": 16,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -6328,6 +6328,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-22",
+          "event": "Parallel Giant Slalom",
+          "rank": 16,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cuiyunshan Galaxy Ski Resort",
+          "category": "Asian Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 15.0
+        },
         {
           "date": "2026-12-19",
           "event": "Parallel Slalom",
@@ -6866,17 +6877,6 @@
           "category": "Qualification",
           "discipline": "Parallel Giant Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-03-22",
-          "event": "Parallel Slalom",
-          "rank": 37,
-          "rank_status": null,
-          "points": 19.4,
-          "place": "Engadin",
-          "category": "World Championships",
-          "discipline": "Parallel Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -6892,7 +6892,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "188936",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=188936&type=result",
-      "current_rank": 21,
+      "current_rank": 7,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -6901,6 +6901,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-22",
+          "event": "Parallel Giant Slalom",
+          "rank": 7,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Cuiyunshan Galaxy Ski Resort",
+          "category": "Asian Cup",
+          "discipline": "Parallel Giant Slalom",
+          "cup_points": 36.0
+        },
         {
           "date": "2026-12-13",
           "event": "Parallel Slalom",
@@ -7438,17 +7449,6 @@
           "place": "Engadin",
           "category": "Qualification",
           "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-20",
-          "event": "Parallel Giant Slalom",
-          "rank": 40,
-          "rank_status": null,
-          "points": 18.5,
-          "place": "Engadin",
-          "category": "World Championships",
-          "discipline": "Parallel Giant Slalom",
           "cup_points": null
         }
       ]
@@ -21481,6 +21481,17 @@
       },
       "recent_results": [
         {
+          "date": "2026-12-22",
+          "event": "Slalom",
+          "rank": null,
+          "rank_status": "DNQ",
+          "points": 0.0,
+          "place": "Courchevel",
+          "category": "World Cup",
+          "discipline": "Slalom",
+          "cup_points": null
+        },
+        {
           "date": "2026-12-11",
           "event": "Slalom",
           "rank": 11,
@@ -22018,17 +22029,6 @@
           "category": "Far East Cup",
           "discipline": "Slalom",
           "cup_points": null
-        },
-        {
-          "date": "2025-02-26",
-          "event": "Giant Slalom",
-          "rank": 9,
-          "rank_status": null,
-          "points": 40.56,
-          "place": "Sugadairakohgen",
-          "category": "Far East Cup",
-          "discipline": "Giant Slalom",
-          "cup_points": 29.0
         }
       ]
     },
