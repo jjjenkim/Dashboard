@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25T22:17:59.931201",
+    "last_updated": "2026-12-26T21:13:16.957515",
     "total_athletes": 43
   },
   "athletes": [
@@ -14022,7 +14022,7 @@
       "team": "Cross Country Team",
       "fis_code": "136287",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=CC&competitorid=136287&type=result",
-      "current_rank": 95,
+      "current_rank": 61,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -14031,6 +14031,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-26",
+          "event": "Interval Start",
+          "rank": 61,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Otoineppu",
+          "category": "Far East Cup",
+          "discipline": "Interval Start",
+          "cup_points": null
+        },
         {
           "date": "2026-12-06",
           "event": "Interval Start",
@@ -14569,17 +14580,6 @@
           "category": "National Championships",
           "discipline": "Sprint Final",
           "cup_points": null
-        },
-        {
-          "date": "2025-01-09",
-          "event": "Sprint Qualification",
-          "rank": 3,
-          "rank_status": null,
-          "points": 404.9,
-          "place": "Alpensia Cross-Country Center",
-          "category": "National Championships",
-          "discipline": "Sprint Qualification",
-          "cup_points": null
         }
       ]
     },
@@ -14604,6 +14604,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-26",
+          "event": "Interval Start",
+          "rank": 71,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Otoineppu",
+          "category": "Far East Cup",
+          "discipline": "Interval Start",
+          "cup_points": null
+        },
         {
           "date": "2026-12-06",
           "event": "Interval Start",
@@ -15138,17 +15149,6 @@
           "rank": 2,
           "rank_status": null,
           "points": 101.01,
-          "place": "Alpensia Cross-Country Center",
-          "category": "FIS",
-          "discipline": "Mass Start",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-02",
-          "event": "Mass Start",
-          "rank": 2,
-          "rank_status": null,
-          "points": 111.27,
           "place": "Alpensia Cross-Country Center",
           "category": "FIS",
           "discipline": "Mass Start",
