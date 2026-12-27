@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-26T21:13:16.957515",
+    "last_updated": "2026-12-27T21:41:15.720746",
     "total_athletes": 43
   },
   "athletes": [
@@ -12283,7 +12283,7 @@
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=JP&competitorid=270266&type=result",
       "current_rank": null,
       "best_rank": null,
-      "season_starts": 48,
+      "season_starts": 49,
       "medals": {
         "gold": 0,
         "silver": 0,
@@ -14022,7 +14022,7 @@
       "team": "Cross Country Team",
       "fis_code": "136287",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=CC&competitorid=136287&type=result",
-      "current_rank": 61,
+      "current_rank": 46,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -14031,6 +14031,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-27",
+          "event": "Interval Start",
+          "rank": 46,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Otoineppu",
+          "category": "Far East Cup",
+          "discipline": "Interval Start",
+          "cup_points": null
+        },
         {
           "date": "2026-12-26",
           "event": "Interval Start",
@@ -14569,17 +14580,6 @@
           "category": "Far East Cup",
           "discipline": "Interval Start",
           "cup_points": 45.0
-        },
-        {
-          "date": "2025-01-09",
-          "event": "Sprint Final",
-          "rank": 2,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Alpensia Cross-Country Center",
-          "category": "National Championships",
-          "discipline": "Sprint Final",
-          "cup_points": null
         }
       ]
     },
@@ -14595,7 +14595,7 @@
       "team": "Cross Country Team",
       "fis_code": "154934",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=CC&competitorid=154934&type=result",
-      "current_rank": 71,
+      "current_rank": 30,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -14604,6 +14604,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-27",
+          "event": "Interval Start",
+          "rank": 30,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Otoineppu",
+          "category": "Far East Cup",
+          "discipline": "Interval Start",
+          "cup_points": 1.0
+        },
         {
           "date": "2026-12-26",
           "event": "Interval Start",
@@ -15142,17 +15153,6 @@
           "category": "Roller Ski Sprint Qualification Asia Cup",
           "discipline": "Sprint Qualification",
           "cup_points": 15.0
-        },
-        {
-          "date": "2025-03-03",
-          "event": "Mass Start",
-          "rank": 2,
-          "rank_status": null,
-          "points": 101.01,
-          "place": "Alpensia Cross-Country Center",
-          "category": "FIS",
-          "discipline": "Mass Start",
-          "cup_points": null
         }
       ]
     },
@@ -22617,7 +22617,7 @@
       "team": "Alpine Skiing Team",
       "fis_code": "261321",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=AL&competitorid=261321&type=result",
-      "current_rank": 18,
+      "current_rank": 2,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -22626,6 +22626,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-27",
+          "event": "Giant Slalom",
+          "rank": 2,
+          "rank_status": null,
+          "points": 52.85,
+          "place": "Nukabira Gensenkyo",
+          "category": "FIS",
+          "discipline": "Giant Slalom",
+          "cup_points": null
+        },
         {
           "date": "2026-12-11",
           "event": "Slalom",
@@ -23164,17 +23175,6 @@
           "category": "Far East Cup",
           "discipline": "Giant Slalom",
           "cup_points": 4.0
-        },
-        {
-          "date": "2025-12-07",
-          "event": "Giant Slalom",
-          "rank": null,
-          "rank_status": "DNF1",
-          "points": 0.0,
-          "place": "Wanlong Ski Resorts",
-          "category": "FIS",
-          "discipline": "Giant Slalom",
-          "cup_points": null
         }
       ]
     }
