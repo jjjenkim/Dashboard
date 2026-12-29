@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-29T01:22:15.207954",
+    "last_updated": "2026-12-29T22:57:01.757852",
     "total_athletes": 43
   },
   "athletes": [
@@ -6319,7 +6319,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "220950",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=220950&type=result",
-      "current_rank": 7,
+      "current_rank": 20,
       "best_rank": 1,
       "season_starts": 50,
       "medals": {
@@ -6328,6 +6328,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-29",
+          "event": "Parallel Slalom",
+          "rank": 20,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Taiwoo ski resorts",
+          "category": "Asian Cup",
+          "discipline": "Parallel Slalom",
+          "cup_points": 11.0
+        },
         {
           "date": "2026-12-28",
           "event": "Parallel Giant Slalom",
@@ -6866,17 +6877,6 @@
           "category": "World Cup",
           "discipline": "Parallel Giant Slalom",
           "cup_points": 1.0
-        },
-        {
-          "date": "2025-12-07",
-          "event": "Parallel Giant Slalom",
-          "rank": 30,
-          "rank_status": null,
-          "points": 0.0,
-          "place": "Mylin",
-          "category": "Qualification",
-          "discipline": "Parallel Giant Slalom",
-          "cup_points": null
         }
       ]
     },
@@ -6892,7 +6892,7 @@
       "team": "Snowboard Alpine Team",
       "fis_code": "188936",
       "fis_url": "https://www.fis-ski.com/DB/general/athlete-biography.html?sectorcode=SB&competitorid=188936&type=result",
-      "current_rank": 4,
+      "current_rank": 30,
       "best_rank": 2,
       "season_starts": 50,
       "medals": {
@@ -6901,6 +6901,17 @@
         "bronze": 0
       },
       "recent_results": [
+        {
+          "date": "2026-12-29",
+          "event": "Parallel Slalom",
+          "rank": 30,
+          "rank_status": null,
+          "points": 0.0,
+          "place": "Taiwoo ski resorts",
+          "category": "Asian Cup",
+          "discipline": "Parallel Slalom",
+          "cup_points": 1.0
+        },
         {
           "date": "2026-12-28",
           "event": "Parallel Giant Slalom",
@@ -7438,17 +7449,6 @@
           "place": "Cortina d Ampezzo",
           "category": "National Championships",
           "discipline": "Parallel Slalom",
-          "cup_points": null
-        },
-        {
-          "date": "2025-03-29",
-          "event": "Giant Slalom",
-          "rank": 3,
-          "rank_status": null,
-          "points": 174.0,
-          "place": "Krvavec",
-          "category": "National Championships",
-          "discipline": "Giant Slalom",
           "cup_points": null
         }
       ]
@@ -21481,6 +21481,17 @@
       },
       "recent_results": [
         {
+          "date": "2026-12-29",
+          "event": "Slalom",
+          "rank": null,
+          "rank_status": "DNF1",
+          "points": 0.0,
+          "place": "Dachstein West / Gosau",
+          "category": "World Cup",
+          "discipline": "Slalom",
+          "cup_points": null
+        },
+        {
           "date": "2026-12-28",
           "event": "Giant Slalom",
           "rank": null,
@@ -22018,17 +22029,6 @@
           "category": "Far East Cup",
           "discipline": "Slalom",
           "cup_points": 40.0
-        },
-        {
-          "date": "2025-02-28",
-          "event": "Slalom",
-          "rank": 3,
-          "rank_status": null,
-          "points": 38.51,
-          "place": "Sugadairakohgen",
-          "category": "Far East Cup",
-          "discipline": "Slalom",
-          "cup_points": 60.0
         }
       ]
     },
